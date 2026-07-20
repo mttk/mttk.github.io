@@ -1,6 +1,7 @@
 ---
 title: "Teaching"
 permalink: /teaching/
+description: "Courses taught by Martin Tutek at the University of Zagreb and TU Darmstadt, including Introduction to AI, Deep Learning, and Text Analysis and Retrieval."
 author_profile: false
 ---
 
