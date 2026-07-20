@@ -37,3 +37,7 @@
 @import "vendor/font-awesome/font-awesome";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+// Site-specific redesign overrides — kept separate from the vendored
+// Minimal Mistakes partials above so upstream files stay untouched.
+@import "custom-redesign";

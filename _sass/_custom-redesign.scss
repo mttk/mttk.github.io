@@ -1,0 +1,332 @@
+/* ==========================================================================
+   CUSTOM REDESIGN OVERRIDES
+   ==========================================================================
+   Site-specific restyle: minimal, single-column, publications-first.
+   Imported last from main.scss so it overrides Minimal Mistakes defaults
+   without editing the vendored theme partials above.
+   ========================================================================== */
+
+$accent: #1f6f78; // muted teal — links & accents only
+$text: #222222;
+$text-muted: #5a5a5a;
+$hairline: #e6e6e6;
+
+/*
+   Typography & color
+   ========================================================================== */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: $text;
+  background: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #1a1a1a;
+  line-height: 1.3;
+}
+
+.page__content {
+  p, li, dl {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  h2 {
+    border-bottom: none;
+    margin-top: 2.2em;
+    font-size: 1.35em;
+  }
+
+  h3 {
+    margin-top: 1.6em;
+    font-size: 1.1em;
+  }
+
+  blockquote {
+    border-left-color: #ddd;
+  }
+}
+
+a {
+  color: $accent;
+
+  &:hover,
+  &:focus {
+    color: darken($accent, 12%);
+  }
+}
+
+.page__meta a {
+  color: inherit;
+}
+
+/*
+   Single-column layout — retire the left sidebar entirely
+   ========================================================================== */
+
+#main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.25em;
+  float: none;
+}
+
+.sidebar {
+  display: none !important;
+}
+
+.page,
+.archive {
+  float: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.page__inner-wrap {
+  float: none;
+  width: 100%;
+}
+
+/*
+   Masthead / navigation — simplified, no heavy borders
+   ========================================================================== */
+
+.masthead {
+  border-bottom: 1px solid $hairline;
+}
+
+.masthead__menu-item--lg {
+  display: none; // brand name duplicates the "About" nav item
+}
+
+.greedy-nav {
+  a {
+    color: $text;
+    font-weight: 500;
+
+    &:hover {
+      color: $accent;
+    }
+  }
+
+  .visible-links a:before {
+    background: $accent;
+  }
+}
+
+/*
+   Buttons, tags, code — de-emphasize the theme's boxy look
+   ========================================================================== */
+
+.btn {
+  display: inline-block;
+  color: $text !important;
+  font-weight: 500;
+  background-color: transparent;
+  border: 1px solid #ccc !important;
+  border-radius: 3px;
+
+  &:hover {
+    background-color: transparent;
+    border-color: $accent !important;
+    color: $accent !important;
+  }
+}
+
+.page__taxonomy-item {
+  border-color: $hairline;
+}
+
+.page__content p > code,
+.page__content a > code,
+.page__content li > code {
+  background: #f7f7f7;
+  border-color: $hairline;
+  box-shadow: none;
+}
+
+/*
+   Intro header — small photo + name + descriptor (homepage)
+   ========================================================================== */
+
+.intro-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5em;
+  margin-bottom: 1.6em;
+  flex-wrap: wrap;
+}
+
+.intro-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.intro-text {
+  min-width: 0;
+
+  h1 {
+    margin: 0 0 0.2em;
+    font-size: 1.7em;
+  }
+
+  .intro-tagline {
+    margin: 0;
+    color: $text-muted;
+    font-size: 1.05em;
+  }
+}
+
+/*
+   Job market note
+   ========================================================================== */
+
+.job-market-note {
+  margin: 1.6em 0;
+  padding: 0.9em 1.1em;
+  border: 1px solid $hairline;
+  border-left: 3px solid $accent;
+  background: #fafcfc;
+  border-radius: 4px;
+  font-size: 0.95em;
+
+  p {
+    margin: 0;
+  }
+
+  p + p {
+    margin-top: 0.5em;
+  }
+}
+
+/*
+   Publication list — homepage "Selected" and the full /publications/ page
+   ========================================================================== */
+
+.pub-list {
+  margin: 0.5em 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+
+.pub-entry {
+  padding: 0.9em 0;
+  border-bottom: 1px solid $hairline;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.pub-title {
+  font-weight: 600;
+}
+
+.pub-authors {
+  margin-top: 0.15em;
+}
+
+.pub-meta {
+  margin-top: 0.15em;
+  color: $text-muted;
+  font-size: 0.92em;
+}
+
+.pub-badges {
+  margin-top: 0.4em;
+}
+
+.pub-badge {
+  display: inline-block;
+  margin-right: 0.4em;
+  padding: 0.1em 0.55em;
+  font-size: 0.78em;
+  color: #444;
+  text-decoration: none;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+
+  &:hover {
+    color: $accent;
+    border-color: $accent;
+  }
+}
+
+.pub-award {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0.05em 0.55em;
+  font-size: 0.75em;
+  color: #7a5b00;
+  background: #fff6e0;
+  border: 1px solid #f0d98b;
+  border-radius: 3px;
+}
+
+.pub-todo {
+  color: #b4552f;
+  font-size: 0.85em;
+}
+
+.pub-year-heading {
+  margin-top: 2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid $hairline;
+}
+
+/*
+   News
+   ========================================================================== */
+
+.news-list {
+  margin: 0.5em 0 0.5em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 0.35em 0;
+    border-bottom: 1px dotted $hairline;
+    font-size: 0.95em;
+  }
+
+  li:last-child {
+    border-bottom: none;
+  }
+}
+
+.news-archive {
+  margin-top: 0.75em;
+
+  summary {
+    cursor: pointer;
+    color: $accent;
+    font-size: 0.9em;
+  }
+
+  .news-list {
+    margin-top: 0.75em;
+  }
+}
+
+/*
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 480px) {
+  .intro-photo {
+    width: 110px;
+    height: 110px;
+  }
+
+  .intro-text h1 {
+    font-size: 1.4em;
+  }
+}
