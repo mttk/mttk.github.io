@@ -15,9 +15,20 @@ $hairline: #e6e6e6;
    Typography & color
    ========================================================================== */
 
+// The theme sets the root font-size to 16px (18px at $medium+) in
+// _reset.scss; override both so every rem/em-based size in the theme
+// scales down with it, rather than just patching body's own size.
+html {
+  font-size: 15px;
+
+  @include breakpoint($medium) {
+    font-size: 15px;
+  }
+}
+
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  font-size: 17px;
+  font-size: 1rem;
   line-height: 1.6;
   color: $text;
   background: #fff;
@@ -93,33 +104,6 @@ a {
 }
 
 /*
-   Masthead / navigation — simplified, no heavy borders
-   ========================================================================== */
-
-.masthead {
-  border-bottom: 1px solid $hairline;
-}
-
-.masthead__menu-item--lg {
-  display: none; // brand name duplicates the "About" nav item
-}
-
-.greedy-nav {
-  a {
-    color: $text;
-    font-weight: 500;
-
-    &:hover {
-      color: $accent;
-    }
-  }
-
-  .visible-links a:before {
-    background: $accent;
-  }
-}
-
-/*
    Buttons, tags, code — de-emphasize the theme's boxy look
    ========================================================================== */
 
@@ -182,6 +166,62 @@ a {
     margin: 0;
     color: $text-muted;
     font-size: 1.05em;
+  }
+}
+
+/*
+   Intro links — jonbarron.info-style inline row: plain-text links
+   (Email / CV / Teaching) plus icon-only links (Scholar, Twitter,
+   Bluesky). This row *is* the site's navigation — there's no
+   separate masthead nav bar.
+   ========================================================================== */
+
+.intro-links {
+  margin-top: 0.6em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 0.95em;
+}
+
+.intro-links__text a {
+  color: $text;
+
+  &:hover {
+    color: $accent;
+  }
+}
+
+.intro-links__sep {
+  color: #bbb;
+}
+
+.intro-links__icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-left: 0.3em;
+
+  a {
+    display: inline-flex;
+    color: $text-muted;
+
+    &:hover {
+      color: $accent;
+    }
+  }
+
+  svg {
+    width: 1.05em;
+    height: 1.05em;
+    fill: currentColor;
+  }
+
+  .fa,
+  .ai {
+    font-size: 1.15em;
+    line-height: 1;
   }
 }
 

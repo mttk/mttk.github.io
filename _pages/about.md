@@ -13,6 +13,18 @@ redirect_from:
   <div class="intro-text">
     <h1>Martin Tutek</h1>
     <p class="intro-tagline">NLP researcher — explainability, safety &amp; controllability of language models</p>
+    <div class="intro-links">
+      <span class="intro-links__text"><a href="mailto:martin.tutek@gmail.com">Email</a></span>
+      <span class="intro-links__sep">/</span>
+      <span class="intro-links__text"><a href="/files/CV_Tutek_Martin_Oct_2025.pdf">CV</a></span>
+      <span class="intro-links__sep">/</span>
+      <span class="intro-links__text"><a href="/teaching/">Teaching</a></span>
+      <span class="intro-links__icons">
+        <a href="https://scholar.google.hr/citations?user=3MK-3e0AAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
+        <a href="https://twitter.com/mtutek" aria-label="Twitter" title="Twitter"><i class="fa fa-twitter-square"></i></a>
+        <a href="https://bsky.app/profile/mtutek.bsky.social" aria-label="Bluesky" title="Bluesky"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg></a>
+      </span>
+    </div>
   </div>
 </div>
 
@@ -21,7 +33,7 @@ I'm a postdoc at [TakeLab](https://takelab.fer.hr/), University of Zagreb, worki
 Previously, I was a postdoc with [Yonatan Belinkov](https://belinkov.com/) at the Technion, on unlearning and faithful explainability of language models, and before that with [Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp) at the [UKP Lab](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp), TU Darmstadt, on the [InterText](https://intertext.ukp-lab.de/) initiative. I did my PhD at the University of Zagreb under [Jan Šnajder](http://www.zemris.fer.hr/~jan/), and before that worked at the European Commission's [Joint Research Centre](https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/joint-research-centre_en) on NLP for the [Sendai Framework for Disaster Risk Reduction](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030).
 
 <div class="job-market-note" markdown="1">
-I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek_Martin_Oct_2025.pdf) and [reach out](/contact/) if you believe me a good fit.
+I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek_Martin_Oct_2025.pdf) and [reach out](mailto:martin.tutek@gmail.com) if you believe me a good fit.
 </div>
 
 ## Selected publications
@@ -80,7 +92,7 @@ I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek
   </li>
 </ul>
 
-See the [full publication list](/publications/) for everything else.
+See [Google Scholar](https://scholar.google.hr/citations?user=3MK-3e0AAAAJ) for everything else.
 
 ## News
 
