@@ -44,15 +44,16 @@ I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek
   <li>Jun 2026 — "Evaluating Pluralism in LLMs" accepted to the Pluralistic Alignment workshop @ ICML 2026 <a href="https://arxiv.org/abs/2606.13254">[paper]</a></li>
   <li>May 2026 — "Old Habits Die Hard" accepted to ICML 2026 <a href="https://arxiv.org/abs/2603.03308">[paper]</a></li>
   <li>Apr 2026 — CRISP accepted to ACL 2026 <a href="https://aclanthology.org/2026.acl-long.82/">[paper]</a></li>
+  <li>Mar 2026 — I gave talks on "From Internals to Integrity: How Insights into Transformer LMs Improve Safety and Faithfulness" at Bocconi University, IMS @ University of Stuttgart, RTG Neuroexplicit models @ University of Saarland, Data and Web Science Group @ University of Mannheim and Lamarr Institute @ University of Bonn!</li>
   <li>Jan 2026 — ManagerBench accepted to ICLR 2026 <a href="https://technion-cs-nlp.github.io/ManagerBench-website/">[paper &amp; data]</a></li>
   <li>Jan 2026 — Sequence-repetition paper accepted to Findings of EACL 2026 <a href="https://arxiv.org/abs/2601.17585">[paper]</a></li>
   <li>Nov 2025 — FUR wins the <strong>Outstanding Paper Award</strong> at EMNLP 2025 <a href="https://aclanthology.org/2025.emnlp-main.504/">[paper]</a></li>
-  <li>Nov 2025 — PragWorld accepted to AAAI 2026 as an oral <a href="https://arxiv.org/abs/2511.13021">[paper]</a></li>
 </ul>
 
 <details class="news-archive">
   <summary>Older news</summary>
   <ul class="news-list">
+    <li>Nov 2025 — PragWorld accepted to AAAI 2026 as an oral <a href="https://arxiv.org/abs/2511.13021">[paper]</a></li>
     <li>Sep 2025 — New preprint: Context Parametrization with Compositional Adapters <a href="https://arxiv.org/abs/2509.22158">[paper]</a></li>
     <li>Aug 2025 — New preprint: CRISP, erasing harmful concepts from LMs via SAEs <a href="https://arxiv.org/abs/2508.13650">[paper]</a></li>
     <li>Jul 2025 — Model-editing intrinsic-features paper accepted to the Interplay workshop @ COLM 2025 <a href="https://openreview.net/pdf?id=qQNiXK0U0J">[paper]</a></li>
