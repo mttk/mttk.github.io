@@ -16,7 +16,7 @@ redirect_from:
     <div class="intro-links">
       <span class="intro-links__text"><a href="mailto:martin.tutek@gmail.com">Email</a></span>
       <span class="intro-links__sep">/</span>
-      <span class="intro-links__text"><a href="/files/CV_Tutek_Martin_Oct_2025.pdf">CV</a></span>
+      <span class="intro-links__text"><a href="/files/CV_Tutek_Martin_Jul_2026.pdf">CV</a></span>
       <span class="intro-links__sep">/</span>
       <span class="intro-links__icons">
         <a href="https://scholar.google.hr/citations?user=3MK-3e0AAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
@@ -34,7 +34,7 @@ I'm a postdoc at [TakeLab](https://takelab.fer.hr/), University of Zagreb, worki
 Previously, I was a postdoc with [Yonatan Belinkov](https://belinkov.com/) at the Technion, on unlearning and faithful explainability of language models, and before that with [Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp) at the [UKP Lab](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp), TU Darmstadt, on the [InterText](https://intertext.ukp-lab.de/) initiative. I did my PhD at the University of Zagreb with [Jan Šnajder](http://www.zemris.fer.hr/~jan/), and before that worked at the European Commission's [Joint Research Centre](https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/joint-research-centre_en) on NLP for the [Sendai Framework for Disaster Risk Reduction](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030).
 
 <div class="job-market-note" markdown="1">
-I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek_Martin_Oct_2025.pdf) and [reach out](mailto:martin.tutek@gmail.com) if you believe me a good fit.
+I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek_Martin_Jul_2026.pdf) and [reach out](mailto:martin.tutek@gmail.com) if you believe me a good fit.
 </div>
 
 ## News
