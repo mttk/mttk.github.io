@@ -10,4 +10,4 @@ redirect_from:
 
 {% include base_path %}
 
-This page redirects to the PDF CV linked from the [home page](/): [CV_Tutek_Martin_Oct_2025.pdf](/files/CV_Tutek_Martin_Oct_2025.pdf).
+This page redirects to the PDF CV linked from the [home page](/): [CV_Tutek_Martin_Jul_2026.pdf](/files/CV_Tutek_Martin_Jul_2026.pdf).
