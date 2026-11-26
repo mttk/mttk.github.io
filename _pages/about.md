@@ -40,20 +40,22 @@ I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek
 ## News
 
 <ul class="news-list">
-  <li>Jul 2026 — "Reasoning Models Know What's Important" accepted to COLM 2026 <a href="https://arxiv.org/abs/2604.18307">[paper]</a></li>
-  <li>Jun 2026 — "Evaluating Pluralism in LLMs" accepted to the Pluralistic Alignment workshop @ ICML 2026 <a href="https://arxiv.org/abs/2606.13254">[paper]</a></li>
-  <li>May 2026 — "Old Habits Die Hard" accepted to ICML 2026 <a href="https://arxiv.org/abs/2603.03308">[paper]</a></li>
-  <li>Apr 2026 — CRISP accepted to ACL 2026 <a href="https://aclanthology.org/2026.acl-long.82/">[paper]</a></li>
+  <li>November 2026 — guest lecture @ Aarhus university NLP course!</li>
+  <li>November 2026 — area chairing ICLR and ICML 2027</li>
+  <li>October 2026 — talk at the Ruder Boskovic Institute on improving LM safety and explanation faithfulness using LM internals! </li>
+  <li>Jul 2026 — Reasoning Models Know What's Important: model latents carry more signal of reasoning step importance than can be gleaned from surface text. Paper accepted to COLM 2026 <a href="https://arxiv.org/abs/2604.18307">[paper]</a></li>
+  <li>Jun 2026 — Our work on Evaluating Pluralism in LLMs has been accepted to the Pluralistic Alignment workshop @ ICML 2026 <a href="https://arxiv.org/abs/2606.13254">[paper]</a></li>
+  <li>May 2026 — Old Habits Die Hard, our behavioral and mechanistic study of how conversational history biases subsequent generations in multi-turn conversations was accepted to ICML 2026 <a href="https://arxiv.org/abs/2603.03308">[paper]</a></li>
+  <li>Apr 2026 — CRISP, our SAE-based unlearning method accepted to ACL 2026 <a href="https://aclanthology.org/2026.acl-long.82/">[paper]</a></li>
   <li>Mar 2026 — I'm co-organizing this year's <a href="https://blackboxnlp.github.io/2026/">BlackBoxNLP</a> workshop, collocated with EMNLP 2026 in Budapest!</li>
   <li>Mar 2026 — I gave talks on improving LM safety and explanation faithfulness at <a href="https://www.unibocconi.it/en">Bocconi</a>, <a href="https://www.ims.uni-stuttgart.de/">Stuttgart</a>, <a href="https://www.neuroexplicit.org/">Saarland</a>, <a href="https://www.uni-mannheim.de/dws/">Mannheim</a> & <a href="https://lamarr-institute.org/">Bonn</a>!</li>
-  <li>Jan 2026 — ManagerBench accepted to ICLR 2026 <a href="https://technion-cs-nlp.github.io/ManagerBench-website/">[paper &amp; data]</a></li>
-  <li>Jan 2026 — Sequence-repetition paper accepted to Findings of EACL 2026 <a href="https://arxiv.org/abs/2601.17585">[paper]</a></li>
-
 </ul>
 
 <details class="news-archive">
   <summary>Older news</summary>
   <ul class="news-list">
+    <li>Jan 2026 — ManagerBench accepted to ICLR 2026 <a href="https://technion-cs-nlp.github.io/ManagerBench-website/">[paper &amp; data]</a></li>
+    <li>Jan 2026 — Sequence-repetition paper accepted to Findings of EACL 2026 <a href="https://arxiv.org/abs/2601.17585">[paper]</a></li>
     <li>Nov 2025 — FUR wins the <strong>Outstanding Paper Award</strong> at EMNLP 2025 <a href="https://aclanthology.org/2025.emnlp-main.504/">[paper]</a></li>
     <li>Nov 2025 — PragWorld accepted to AAAI 2026 as an oral <a href="https://arxiv.org/abs/2511.13021">[paper]</a></li>
     <li>Sep 2025 — New preprint: Context Parametrization with Compositional Adapters <a href="https://arxiv.org/abs/2509.22158">[paper]</a></li>
