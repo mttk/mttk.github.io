@@ -12,7 +12,7 @@ redirect_from:
   <img src="/images/profile.jpeg" alt="Martin Tutek" class="intro-photo">
   <div class="intro-text">
     <h1>Martin Tutek</h1>
-    <p class="intro-tagline">(Im)proving explainability, safety &amp; controllability of language models</p>
+    <p class="intro-tagline">Explainability, safety &amp; controllability of language models</p>
     <div class="intro-links">
       <span class="intro-links__text"><a href="mailto:martin.tutek@gmail.com">Email</a></span>
       <span class="intro-links__sep">/</span>
