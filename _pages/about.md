@@ -36,15 +36,16 @@ Previously, I was a postdoc with [Yonatan Belinkov](https://belinkov.com/) at th
 ## News
 
 <ul class="news-list">
-  <li>November 2026 — guest lecture @ Aarhus university NLP course!</li>
-  <li>November 2026 — area chairing ICLR and ICML 2027</li>
-  <li>October 2026 — talk at the Ruder Boskovic Institute on improving LM safety and explanation faithfulness using LM internals! </li>
+  <li>November 2026 — guest lecture @ Aarhus university NLP course! <a href="https://docs.google.com/presentation/d/1VcV7C-T_0m5SOxfPnDf8j_1UumB6h9cbBCEeBOEqMrk/edit?usp=sharing">[slides]</a> </li>
+  <li>November 2026 — area chairing ICLR 2027 and ICML 2027</li>
+  <li>October 2026 — talk at the Ruder Boskovic Institute on improving LM safety and explanation faithfulness using LM internals! <a href="https://docs.google.com/presentation/d/12IhUtqFW7a54pmnXaaGpuKJqNMfFf-DpKy85yFzOdoE/edit?usp=sharing">[slides]</a> </li>
   <li>Jul 2026 — Reasoning Models Know What's Important: model latents carry more signal of reasoning step importance than can be gleaned from surface text. Paper accepted to COLM 2026 <a href="https://arxiv.org/abs/2604.18307">[paper]</a></li>
   <li>Jun 2026 — Our work on Evaluating Pluralism in LLMs has been accepted to the Pluralistic Alignment workshop @ ICML 2026 <a href="https://arxiv.org/abs/2606.13254">[paper]</a></li>
   <li>May 2026 — Old Habits Die Hard, our behavioral and mechanistic study of how conversational history biases subsequent generations in multi-turn conversations was accepted to ICML 2026 <a href="https://arxiv.org/abs/2603.03308">[paper]</a></li>
   <li>Apr 2026 — CRISP, our SAE-based unlearning method accepted to ACL 2026 <a href="https://aclanthology.org/2026.acl-long.82/">[paper]</a></li>
   <li>Mar 2026 — I'm co-organizing this year's <a href="https://blackboxnlp.github.io/2026/">BlackBoxNLP</a> workshop, collocated with EMNLP 2026 in Budapest!</li>
   <li>Mar 2026 — I gave talks on improving LM safety and explanation faithfulness at <a href="https://www.unibocconi.it/en">Bocconi</a>, <a href="https://www.ims.uni-stuttgart.de/">Stuttgart</a>, <a href="https://www.neuroexplicit.org/">Saarland</a>, <a href="https://www.uni-mannheim.de/dws/">Mannheim</a> & <a href="https://lamarr-institute.org/">Bonn</a>!</li>
+  <li>Feb 2026  — I received a research grant from <a href="https://coefficientgiving.org/">Coefficient Giving</a> to study encoded reasoning in LLMs using machine unlearning!</li>
 </ul>
 
 <details class="news-archive">
