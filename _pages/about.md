@@ -36,9 +36,9 @@ Previously, I was a postdoc with [Yonatan Belinkov](https://belinkov.com/) at th
 ## News
 
 <ul class="news-list">
-  <li>November 2026 — guest lecture @ Aarhus university NLP course! <a href="https://docs.google.com/presentation/d/1VcV7C-T_0m5SOxfPnDf8j_1UumB6h9cbBCEeBOEqMrk/edit?usp=sharing">[slides]</a> </li>
-  <li>November 2026 — area chairing ICLR 2027 and ICML 2027</li>
-  <li>October 2026 — talk at the Ruder Boskovic Institute on improving LM safety and explanation faithfulness using LM internals! <a href="https://docs.google.com/presentation/d/12IhUtqFW7a54pmnXaaGpuKJqNMfFf-DpKy85yFzOdoE/edit?usp=sharing">[slides]</a> </li>
+  <li>November 2026 — Guest lecture @ Aarhus university NLP course! <a href="https://docs.google.com/presentation/d/1VcV7C-T_0m5SOxfPnDf8j_1UumB6h9cbBCEeBOEqMrk/edit?usp=sharing">[slides]</a> </li>
+  <li>November 2026 — Area chairing ICLR 2027 and ICML 2027</li>
+  <li>October 2026 — Invited talk at the Ruder Boskovic Institute on improving LM safety and explanation faithfulness using LM internals! <a href="https://docs.google.com/presentation/d/12IhUtqFW7a54pmnXaaGpuKJqNMfFf-DpKy85yFzOdoE/edit?usp=sharing">[slides]</a> </li>
   <li>Jul 2026 — Reasoning Models Know What's Important: model latents carry more signal of reasoning step importance than can be gleaned from surface text. Paper accepted to COLM 2026 <a href="https://arxiv.org/abs/2604.18307">[paper]</a></li>
   <li>Jun 2026 — Our work on Evaluating Pluralism in LLMs has been accepted to the Pluralistic Alignment workshop @ ICML 2026 <a href="https://arxiv.org/abs/2606.13254">[paper]</a></li>
   <li>May 2026 — Old Habits Die Hard, our behavioral and mechanistic study of how conversational history biases subsequent generations in multi-turn conversations was accepted to ICML 2026 <a href="https://arxiv.org/abs/2603.03308">[paper]</a></li>
