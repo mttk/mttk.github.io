@@ -33,10 +33,6 @@ I'm a postdoc at [TakeLab](https://takelab.fer.hr/), University of Zagreb, worki
 
 Previously, I was a postdoc with [Yonatan Belinkov](https://belinkov.com/) at the Technion, on unlearning and faithful explainability of language models, and before that with [Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp) at the [UKP Lab](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp), TU Darmstadt, on the [InterText](https://intertext.ukp-lab.de/) initiative. I did my PhD at the University of Zagreb with [Jan Šnajder](http://www.zemris.fer.hr/~jan/), and before that worked at the European Commission's [Joint Research Centre](https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/joint-research-centre_en) on NLP for the [Sendai Framework for Disaster Risk Reduction](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030).
 
-<div class="job-market-note" markdown="1">
-I am on the job market for academic opportunities. Check my [CV](/files/CV_Tutek_Martin_Jul_2026.pdf) and [reach out](mailto:martin.tutek@gmail.com) if you believe me a good fit.
-</div>
-
 ## News
 
 <ul class="news-list">
