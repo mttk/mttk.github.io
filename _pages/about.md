@@ -1,7 +1,7 @@
 ---
 permalink: /
 excerpt: "About me"
-description: "Martin Tutek is a postdoctoral researcher at TakeLab, University of Zagreb, working on explainability, safety, and controllability of large language models."
+description: "Martin Tutek is an asisstant professor at the Faculty of Electrical Engineering, University of Zagreb, working on explainability, safety, and controllability of large language models."
 author_profile: false
 redirect_from: 
   - /about/
@@ -29,7 +29,7 @@ redirect_from:
   </div>
 </div>
 
-I'm a postdoc at [TakeLab](https://takelab.fer.hr/), University of Zagreb, working on faithful explainability, safety, and controllability of language models.
+I'm an assistant professor at the Faculty of Electrical Engineering and Computing, University of Zagreb and a member of [TakeLab](https://takelab.fer.hr/). My primary interests are faithful explainability, safety, and controllability of language models.
 
 Previously, I was a postdoc with [Yonatan Belinkov](https://belinkov.com/) at the Technion, on unlearning and faithful explainability of language models, and before that with [Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp) at the [UKP Lab](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp), TU Darmstadt, on the [InterText](https://intertext.ukp-lab.de/) initiative. I did my PhD at the University of Zagreb with [Jan Šnajder](http://www.zemris.fer.hr/~jan/), and before that worked at the European Commission's [Joint Research Centre](https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/joint-research-centre_en) on NLP for the [Sendai Framework for Disaster Risk Reduction](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030).
 
